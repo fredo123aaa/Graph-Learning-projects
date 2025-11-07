@@ -118,8 +118,6 @@ pip install -r requirements.txt
 | `Embedding_Fredo_Alejos_Arrieta.ipynb` | Node embeddings | Spectral embeddings, node2vec, t-SNE visualization |
 | `GNN_Alejos_Arrieta_Fredo.ipynb` | Graph neural networks | GCN, GraphSAGE, message passing, class prediction |
 
-You may expand this as new notebooks are added.
-
 ---
 
 ## Results & Visualizations
